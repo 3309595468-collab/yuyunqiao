@@ -1,0 +1,11 @@
+/build/
+/data/
+*.exe
+*.zip
+*.pem
+*.key
+*.log
+*.pid
+config.xml
+.stfolder/
+.stversions/

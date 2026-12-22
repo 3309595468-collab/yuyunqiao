@@ -1,0 +1,33 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+ <Style TargetType="Button">
+  <Setter Property="FontSize" Value="14"/>
+  <Setter Property="Background" Value="#EAF1F4"/>
+  <Setter Property="Foreground" Value="#25475F"/>
+  <Setter Property="Padding" Value="16,9"/>
+  <Setter Property="Cursor" Value="Hand"/>
+  <Setter Property="Template">
+   <Setter.Value>
+    <ControlTemplate TargetType="Button">
+     <Border x:Name="Back" Background="{TemplateBinding Background}" Padding="{TemplateBinding Padding}" CornerRadius="7">
+      <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+     </Border>
+     <ControlTemplate.Triggers>
+      <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Back" Property="Opacity" Value="0.78"/></Trigger>
+      <Trigger Property="IsPressed" Value="True"><Setter TargetName="Back" Property="Opacity" Value="0.56"/></Trigger>
+      <Trigger Property="IsEnabled" Value="False"><Setter TargetName="Back" Property="Opacity" Value="0.5"/></Trigger>
+     </ControlTemplate.Triggers>
+    </ControlTemplate>
+   </Setter.Value>
+  </Setter>
+ </Style>
+ <Style x:Key="Primary" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+  <Setter Property="Background" Value="#007C70"/><Setter Property="Foreground" Value="White"/><Setter Property="FontWeight" Value="SemiBold"/>
+ </Style>
+ <Style x:Key="Card" TargetType="Border">
+  <Setter Property="Background" Value="White"/><Setter Property="CornerRadius" Value="12"/>
+  <Setter Property="BorderThickness" Value="1"/><Setter Property="BorderBrush" Value="#DCE5E9"/><Setter Property="Padding" Value="20"/>
+ </Style>
+ <Style TargetType="TextBox">
+  <Setter Property="Padding" Value="9,8"/><Setter Property="BorderBrush" Value="#C6D6DB"/><Setter Property="VerticalContentAlignment" Value="Center"/>
+ </Style>
+</ResourceDictionary>
